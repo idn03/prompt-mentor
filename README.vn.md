@@ -1,37 +1,60 @@
 # Prompt Mentor
 
-Agent Skill dành cho Codex, giúp lập trình viên cải thiện tiếng Anh và viết prompt lập trình rõ ràng hơn. Skill đưa ra góp ý ngắn về cách diễn đạt, mục tiêu và hành vi mong đợi, đồng thời giữ nguyên ý định ban đầu của người dùng.
+Agent Skill giúp lập trình viên cải thiện tiếng Anh và viết prompt lập trình rõ ràng hơn. Skill góp ý ngắn về cách diễn đạt, mục tiêu và hành vi mong đợi, đồng thời giữ nguyên ý định ban đầu của người dùng.
 
-## Cài đặt cho Codex
+## Cài đặt
 
-Sao chép hoặc tạo symbolic link repository này vào một thư mục skill của Codex:
+### Codex
 
-- Cá nhân: `~/.agents/skills/prompt-mentor/`
-- Theo dự án: `.agents/skills/prompt-mentor/`
+Trong một dự án, đặt thư mục skill tại `.agents/skills/prompt-mentor/`. 
+Để dùng cá nhân trên máy, đặt tại `~/.agents/skills/prompt-mentor/`. 
+Codex tự tìm skill của repository trong `.agents/skills/`. [Vị trí skill của Codex](https://learn.chatgpt.com/docs/build-skills)
 
-Mở phiên Codex mới nếu skill chưa xuất hiện. Có thể gọi trực tiếp bằng `$prompt-mentor`, hoặc bật chế độ auto cho dự án như hướng dẫn bên dưới.
+### Antigravity
+
+Trong một dự án, đặt thư mục này tại `.agents/skills/prompt-mentor/`. 
+Để dùng trên toàn máy, đặt tại `~/.agents/skills/prompt-mentor/`. 
+Antigravity quét thư mục `.agents/skills/` trong repository. [Agent Skills của Antigravity](https://antigravity.google/docs/skills/)
+
+### Claude Code
+
+Trong một dự án, đặt thư mục này tại `.claude/skills/prompt-mentor/`. 
+Để dùng cá nhân, đặt tại `~/.claude/skills/prompt-mentor/`. 
+Giữ `SKILL.md` ở cấp đầu tiên bên trong thư mục skill. [Skills của Claude Code](https://code.claude.com/docs/en/skills)
+
+### Cài đặt bằng cách yêu cầu agent
+
+Trong repository GitHub đích, yêu cầu coding agent cài skill. Ví dụ:
+
+```text
+Please install the Prompt Mentor skill from https://github.com/idn03/prompt-mentor into this repository for Codex / Antigravity / Claude Code. Put copies in .agents/skills/prompt-mentor/ and .claude/skills/prompt-mentor/, preserve the skill files, and report the files you added.
+```
 
 ## Chế độ góp ý
 
-Dự án mặc định dùng chế độ manual. Hãy yêu cầu góp ý trong prompt lập trình hoặc yêu cầu sau khi hoàn thành:
+Dự án mặc định dùng chế độ manual. Yêu cầu góp ý trong prompt lập trình hoặc sau khi hoàn thành:
 
 ```text
 Please review my last coding prompt with Prompt Mentor.
 ```
 
-Để tự động nhận góp ý trong một dự án, yêu cầu Codex:
+Để tự động nhận góp ý trong một dự án, yêu cầu agent:
 
 ```text
 Enable Prompt Mentor auto mode for this project.
 ```
 
-Codex ghi lựa chọn vào phần Prompt Mentor trong file `AGENTS.md` ở thư mục gốc dự án. Để tắt góp ý tự động, hãy yêu cầu:
+Agent ghi lựa chọn vào phần Prompt Mentor trong `AGENTS.md` ở thư mục gốc dự án. Để tắt góp ý tự động, hãy yêu cầu:
 
 ```text
 Switch this project to manual mode.
 ```
 
-Thay đổi chế độ có hiệu lực ngay trong cuộc hội thoại hiện tại. Hãy mở cuộc hội thoại mới trong dự án để nạp hướng dẫn vừa thay đổi. Mỗi phần góp ý gồm một đến ba ý ngắn bằng tiếng Anh. Nếu yêu cầu xem lại được gửi sau đó, skill dùng prompt lập trình gần nhất trong cuộc hội thoại và chỉ trả về phần góp ý.
+Thay đổi chế độ có hiệu lực ngay trong cuộc hội thoại hiện tại. Mở cuộc hội thoại mới trong dự án để nạp hướng dẫn vừa thay đổi. Mỗi phần góp ý gồm một đến ba ý ngắn bằng tiếng Anh. Nếu được yêu cầu xem lại sau đó, skill dùng prompt lập trình gần nhất trong cuộc hội thoại và chỉ trả về phần góp ý.
+
+## Lượng token sử dụng
+
+File hướng dẫn chính `SKILL.md` sử dụng dưới 500 tokens theo ước lượng của tokenizer tiêu chuẩn. Các ví dụ hỗ trợ được tách riêng và chỉ đọc khi cần, nên mặc định không làm tăng token cho mỗi lần dùng. Số token thực tế có thể khác nhau tùy model và agent.
 
 ## Ví dụ
 
