@@ -1,6 +1,8 @@
-# Prompt Mentor
-
-![Prompt Mentor logo](assets/prompt-mentor-logo.png)
+<div align="center">
+  <img src="./assets/prompt-mentor-logo.png" width="120" height="120" alt="Prompt Mentor logo">
+  <h1>PROMPT MENTOR</h1>
+  <p>Write better. Think clearer. Build smarter.</p>
+</div>
 
 An Agent Skill that helps developers improve English and write clearer coding prompts. It gives brief feedback on wording, goals, and expected behavior while preserving the developer's original intent.
 

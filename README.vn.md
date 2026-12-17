@@ -1,6 +1,8 @@
-# Prompt Mentor
-
-![Logo Prompt Mentor](assets/prompt-mentor-logo.png)
+<div align="center">
+  <img src="./assets/prompt-mentor-logo.png" width="120" height="120" alt="Prompt Mentor logo">
+  <h1>PROMPT MENTOR</h1>
+  <p>Write better. Think clearer. Build smarter.</p>
+</div>
 
 Agent Skill giúp lập trình viên cải thiện tiếng Anh và viết prompt lập trình rõ ràng hơn. Skill góp ý ngắn về cách diễn đạt, mục tiêu và hành vi mong đợi, đồng thời giữ nguyên ý định ban đầu của người dùng.
 
