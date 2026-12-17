@@ -1,5 +1,7 @@
 # Prompt Mentor
 
+![Logo Prompt Mentor](assets/prompt-mentor-logo.png)
+
 Agent Skill giúp lập trình viên cải thiện tiếng Anh và viết prompt lập trình rõ ràng hơn. Skill góp ý ngắn về cách diễn đạt, mục tiêu và hành vi mong đợi, đồng thời giữ nguyên ý định ban đầu của người dùng.
 
 ## Cài đặt

@@ -1,5 +1,7 @@
 # Prompt Mentor
 
+![Prompt Mentor logo](assets/prompt-mentor-logo.png)
+
 An Agent Skill that helps developers improve English and write clearer coding prompts. It gives brief feedback on wording, goals, and expected behavior while preserving the developer's original intent.
 
 ## Install
