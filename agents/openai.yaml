@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prompt Mentor"
+  short_description: "Improve English and coding prompts"
+  default_prompt: "Use $prompt-mentor to review my latest coding prompt."
+policy:
+  allow_implicit_invocation: true
