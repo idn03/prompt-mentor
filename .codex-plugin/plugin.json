@@ -1,0 +1,6 @@
+{
+  "name": "prompt-mentor",
+  "version": "1.0.0",
+  "description": "Help developers improve English and clarify coding prompts.",
+  "skills": "./skills/"
+}

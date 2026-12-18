@@ -10,9 +10,14 @@ An Agent Skill that helps developers improve English and write clearer coding pr
 
 ### Codex
 
-For a project, place this skill folder at `.agents/skills/prompt-mentor/`. 
-For personal use, place it at `~/.agents/skills/prompt-mentor/`. 
-Codex discovers repository skills under `.agents/skills/`. [Codex skill locations](https://learn.chatgpt.com/docs/build-skills)
+Install from the Prompt Mentor marketplace:
+
+```sh
+codex plugin marketplace add idn03/prompt-mentor
+codex plugin add prompt-mentor@prompt-mentor
+```
+
+Or run the included installer with `./scripts/install-codex.sh`. It runs the same Codex CLI commands. [Codex plugin guide](https://developers.openai.com/plugins/build/plugins)
 
 ### Antigravity
 

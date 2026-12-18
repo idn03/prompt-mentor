@@ -10,9 +10,14 @@ Agent Skill giúp lập trình viên cải thiện tiếng Anh và viết prompt
 
 ### Codex
 
-Trong một dự án, đặt thư mục skill tại `.agents/skills/prompt-mentor/`. 
-Để dùng cá nhân trên máy, đặt tại `~/.agents/skills/prompt-mentor/`. 
-Codex tự tìm skill của repository trong `.agents/skills/`. [Vị trí skill của Codex](https://learn.chatgpt.com/docs/build-skills)
+Cài đặt từ marketplace của Prompt Mentor:
+
+```sh
+codex plugin marketplace add idn03/prompt-mentor
+codex plugin add prompt-mentor@prompt-mentor
+```
+
+Hoặc chạy script đi kèm bằng `./scripts/install-codex.sh`. Script chạy cùng các lệnh Codex CLI ở trên. [Hướng dẫn Codex plugin](https://developers.openai.com/plugins/build/plugins)
 
 ### Antigravity
 

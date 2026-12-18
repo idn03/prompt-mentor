@@ -1,0 +1,17 @@
+{
+  "name": "prompt-mentor",
+  "plugins": [
+    {
+      "name": "prompt-mentor",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/idn03/prompt-mentor.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
